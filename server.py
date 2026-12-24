@@ -49,7 +49,6 @@ Visitor's question: {question}
             "reply": "Sorry, I am having trouble right now."
         }), 500
 
-
 if __name__ == "__main__":
     print("Starting Flask server...")
-   app.run(host="0.0.0.0", port=5000, debug=False)
+    app.run(host="0.0.0.0", port=5000, debug=False)
