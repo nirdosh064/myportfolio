@@ -7,8 +7,12 @@ import os
 
 load_dotenv(os.path.join(os.path.dirname(__file__), ".env"))
 
-app = Flask(__name__)
+app = Flask(__name__, static_folder=".", static_url_path="")
 CORS(app)
+
+@app.route("/")
+def home():
+    return app.send_static_file("index.html")
 
 api_key = os.getenv("GEMINI_API_KEY")
 
